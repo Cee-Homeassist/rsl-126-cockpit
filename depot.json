@@ -3,7 +3,7 @@
   "start_date": "2026-12-01",
   "start_eur": 30000,
   "positions_as_of": "2026-12-10",
-  "updated_at": "2026-12-10T16:53:09+01:00",
+  "updated_at": "2026-12-10T17:15:43+01:00",
   "cash_eur": 45.04,
   "previous_close": {
     "at": "2026-12-09T22:00:00+01:00",
@@ -137,6 +137,10 @@
     {
       "at": "2026-12-10T16:53:09+01:00",
       "equity_eur": 30158.64
+    },
+    {
+      "at": "2026-12-10T17:15:43+01:00",
+      "equity_eur": 30081.45
     }
   ],
   "positions": [
@@ -147,50 +151,11 @@
       "currency": "USD",
       "quantity": 19.789076,
       "cost_eur": 1997.0,
-      "entry_price": 108.79,
-      "quote_price": 114.46,
-      "quote_at": "2026-12-10T16:52:59+01:00",
+      "entry_price": 108.86,
+      "quote_price": 114.3,
+      "quote_at": "2026-12-10T17:15:45+01:00",
       "quote_type": "last",
-      "value_eur": 2099.03
-    },
-    {
-      "ticker": "V",
-      "name": "Visa",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 5.058115,
-      "cost_eur": 1997.0,
-      "entry_price": 425.61,
-      "quote_price": 433.36,
-      "quote_at": "2026-12-10T16:53:10+01:00",
-      "quote_type": "last",
-      "value_eur": 2031.31
-    },
-    {
-      "ticker": "LONN.SW",
-      "name": "Lonza Group",
-      "market": "HDAX",
-      "currency": "CHF",
-      "quantity": 2.708839,
-      "cost_eur": 1997.0,
-      "entry_price": 686.43,
-      "quote_price": 696.8,
-      "quote_at": "2026-12-10T16:38:06+01:00",
-      "quote_type": "last",
-      "value_eur": 2025.13
-    },
-    {
-      "ticker": "MSI",
-      "name": "Motorola Solutions",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 3.97551,
-      "cost_eur": 1997.0,
-      "entry_price": 541.52,
-      "quote_price": 549.63,
-      "quote_at": "2026-12-10T16:53:10+01:00",
-      "quote_type": "last",
-      "value_eur": 2024.91
+      "value_eur": 2094.74
     },
     {
       "ticker": "TLX.DE",
@@ -200,10 +165,49 @@
       "quantity": 14.540817,
       "cost_eur": 1997.0,
       "entry_price": 137.2,
-      "quote_price": 139.1,
-      "quote_at": "2026-12-10T16:38:06+01:00",
+      "quote_price": 139.0,
+      "quote_at": "2026-12-10T17:00:12+01:00",
       "quote_type": "last",
-      "value_eur": 2022.63
+      "value_eur": 2021.17
+    },
+    {
+      "ticker": "V",
+      "name": "Visa",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 5.058115,
+      "cost_eur": 1997.0,
+      "entry_price": 425.89,
+      "quote_price": 431.44,
+      "quote_at": "2026-12-10T17:15:45+01:00",
+      "quote_type": "last",
+      "value_eur": 2021.0
+    },
+    {
+      "ticker": "LONN.SW",
+      "name": "Lonza Group",
+      "market": "HDAX",
+      "currency": "CHF",
+      "quantity": 2.708839,
+      "cost_eur": 1997.0,
+      "entry_price": 686.36,
+      "quote_price": 693.8,
+      "quote_at": "2026-12-10T17:00:24+01:00",
+      "quote_type": "last",
+      "value_eur": 2016.62
+    },
+    {
+      "ticker": "MSI",
+      "name": "Motorola Solutions",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 3.97551,
+      "cost_eur": 1997.0,
+      "entry_price": 541.87,
+      "quote_price": 547.05,
+      "quote_at": "2026-12-10T17:15:37+01:00",
+      "quote_type": "last",
+      "value_eur": 2014.08
     },
     {
       "ticker": "EW",
@@ -212,24 +216,11 @@
       "currency": "USD",
       "quantity": 20.624539,
       "cost_eur": 1997.0,
-      "entry_price": 104.38,
-      "quote_price": 105.21,
-      "quote_at": "2026-12-10T16:52:15+01:00",
+      "entry_price": 104.45,
+      "quote_price": 105.27,
+      "quote_at": "2026-12-10T17:15:10+01:00",
       "quote_type": "last",
-      "value_eur": 2010.85
-    },
-    {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 3.246184,
-      "cost_eur": 1997.0,
-      "entry_price": 663.18,
-      "quote_price": 667.88,
-      "quote_at": "2026-12-10T16:53:05+01:00",
-      "quote_type": "last",
-      "value_eur": 2009.14
+      "value_eur": 2010.7
     },
     {
       "ticker": "COST",
@@ -238,37 +229,24 @@
       "currency": "USD",
       "quantity": 2.018731,
       "cost_eur": 1997.0,
-      "entry_price": 1066.41,
-      "quote_price": 1072.57,
-      "quote_at": "2026-12-10T16:53:07+01:00",
+      "entry_price": 1067.1,
+      "quote_price": 1071.34,
+      "quote_at": "2026-12-10T17:15:43+01:00",
       "quote_type": "last",
-      "value_eur": 2006.52
+      "value_eur": 2002.91
     },
     {
-      "ticker": "LLY",
-      "name": "Eli Lilly",
+      "ticker": "MA",
+      "name": "Mastercard",
       "market": "NDX",
       "currency": "USD",
-      "quantity": 1.548683,
+      "quantity": 3.246184,
       "cost_eur": 1997.0,
-      "entry_price": 1390.08,
-      "quote_price": 1393.54,
-      "quote_at": "2026-12-10T16:53:10+01:00",
+      "entry_price": 663.61,
+      "quote_price": 666.03,
+      "quote_at": "2026-12-10T17:15:35+01:00",
       "quote_type": "last",
-      "value_eur": 1999.96
-    },
-    {
-      "ticker": "IDXX",
-      "name": "IDEXX Laboratories",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 3.052362,
-      "cost_eur": 1997.0,
-      "entry_price": 705.29,
-      "quote_price": 705.84,
-      "quote_at": "2026-12-10T16:53:04+01:00",
-      "quote_type": "last",
-      "value_eur": 1996.56
+      "value_eur": 2002.28
     },
     {
       "ticker": "HNR1.DE",
@@ -279,7 +257,7 @@
       "cost_eur": 1997.0,
       "entry_price": 297.8,
       "quote_price": 298.0,
-      "quote_at": "2026-12-10T16:37:52+01:00",
+      "quote_at": "2026-12-10T17:00:12+01:00",
       "quote_type": "last",
       "value_eur": 1996.34
     },
@@ -290,11 +268,37 @@
       "currency": "GBp",
       "quantity": 15.824787,
       "cost_eur": 1997.0,
-      "entry_price": 10511.43,
+      "entry_price": 10508.78,
       "quote_price": 10495.0,
-      "quote_at": "2026-12-10T16:38:06+01:00",
+      "quote_at": "2026-12-10T17:00:23+01:00",
       "quote_type": "last",
-      "value_eur": 1991.81
+      "value_eur": 1992.31
+    },
+    {
+      "ticker": "LLY",
+      "name": "Eli Lilly",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 1.548683,
+      "cost_eur": 1997.0,
+      "entry_price": 1390.99,
+      "quote_price": 1387.78,
+      "quote_at": "2026-12-10T17:15:40+01:00",
+      "quote_type": "last",
+      "value_eur": 1990.4
+    },
+    {
+      "ticker": "IDXX",
+      "name": "IDEXX Laboratories",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 3.052362,
+      "cost_eur": 1997.0,
+      "entry_price": 705.75,
+      "quote_price": 703.49,
+      "quote_at": "2026-12-10T17:14:47+01:00",
+      "quote_type": "last",
+      "value_eur": 1988.62
     },
     {
       "ticker": "TMO",
@@ -303,11 +307,11 @@
       "currency": "USD",
       "quantity": 3.144036,
       "cost_eur": 1997.0,
-      "entry_price": 684.73,
-      "quote_price": 681.13,
-      "quote_at": "2026-12-10T16:53:09+01:00",
+      "entry_price": 685.17,
+      "quote_price": 681.06,
+      "quote_at": "2026-12-10T17:15:43+01:00",
       "quote_type": "last",
-      "value_eur": 1984.53
+      "value_eur": 1983.04
     },
     {
       "ticker": "MTD",
@@ -316,11 +320,11 @@
       "currency": "USD",
       "quantity": 1.271132,
       "cost_eur": 1997.0,
-      "entry_price": 1693.61,
-      "quote_price": 1680.9,
-      "quote_at": "2026-12-10T16:52:12+01:00",
+      "entry_price": 1694.71,
+      "quote_price": 1679.6,
+      "quote_at": "2026-12-10T17:15:34+01:00",
       "quote_type": "last",
-      "value_eur": 1980.04
+      "value_eur": 1977.22
     },
     {
       "ticker": "AJG",
@@ -329,11 +333,11 @@
       "currency": "USD",
       "quantity": 7.499861,
       "cost_eur": 1997.0,
-      "entry_price": 287.05,
-      "quote_price": 278.39,
-      "quote_at": "2026-12-10T16:53:06+01:00",
+      "entry_price": 287.23,
+      "quote_price": 277.15,
+      "quote_at": "2026-12-10T17:15:29+01:00",
       "quote_type": "last",
-      "value_eur": 1934.84
+      "value_eur": 1924.98
     }
   ]
 }
