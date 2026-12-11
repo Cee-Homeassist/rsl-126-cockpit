@@ -3,11 +3,11 @@
   "start_date": "2026-12-01",
   "start_eur": 30000,
   "positions_as_of": "2026-12-11",
-  "updated_at": "2026-12-11T09:15:42+01:00",
+  "updated_at": "2026-12-11T10:15:40+01:00",
   "cash_eur": 45.04,
   "previous_close": {
     "at": "2026-12-10T22:00:00+01:00",
-    "equity_eur": 29766.31
+    "equity_eur": 29761.9
   },
   "markets": {
     "US": "closed",
@@ -156,7 +156,7 @@
     },
     {
       "at": "2026-12-10T22:00:00+01:00",
-      "equity_eur": 29766.31
+      "equity_eur": 29761.9
     },
     {
       "at": "2026-12-10T22:15:44+01:00",
@@ -165,6 +165,10 @@
     {
       "at": "2026-12-11T09:15:42+01:00",
       "equity_eur": 29846.81
+    },
+    {
+      "at": "2026-12-11T10:15:40+01:00",
+      "equity_eur": 29783.75
     }
   ],
   "positions": [
@@ -175,11 +179,102 @@
       "currency": "USD",
       "quantity": 19.789076,
       "cost_eur": 1997.0,
-      "entry_price": 109.12,
+      "entry_price": 109.2,
       "quote_price": 112.17,
       "quote_at": "2026-12-10T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 2050.82
+      "value_eur": 2049.26
+    },
+    {
+      "ticker": "V",
+      "name": "Visa",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 5.058115,
+      "cost_eur": 1997.0,
+      "entry_price": 427.23,
+      "quote_price": 430.51,
+      "quote_at": "2026-12-10T22:00:02+01:00",
+      "quote_type": "close",
+      "value_eur": 2010.33
+    },
+    {
+      "ticker": "LONN.SW",
+      "name": "Lonza Group",
+      "market": "HDAX",
+      "currency": "CHF",
+      "quantity": 2.708839,
+      "cost_eur": 1997.0,
+      "entry_price": 683.92,
+      "quote_price": 686.8,
+      "quote_at": "2026-12-11T10:00:31+01:00",
+      "quote_type": "last",
+      "value_eur": 2003.39
+    },
+    {
+      "ticker": "EW",
+      "name": "Edwards Lifesciences",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 20.624539,
+      "cost_eur": 1997.0,
+      "entry_price": 104.78,
+      "quote_price": 105.06,
+      "quote_at": "2026-12-10T22:00:02+01:00",
+      "quote_type": "close",
+      "value_eur": 2000.4
+    },
+    {
+      "ticker": "MSI",
+      "name": "Motorola Solutions",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 3.97551,
+      "cost_eur": 1997.0,
+      "entry_price": 543.57,
+      "quote_price": 544.66,
+      "quote_at": "2026-12-10T22:00:02+01:00",
+      "quote_type": "close",
+      "value_eur": 1999.01
+    },
+    {
+      "ticker": "IDXX",
+      "name": "IDEXX Laboratories",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 3.052362,
+      "cost_eur": 1997.0,
+      "entry_price": 707.96,
+      "quote_price": 707.59,
+      "quote_at": "2026-12-10T22:00:01+01:00",
+      "quote_type": "close",
+      "value_eur": 1993.95
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 3.246184,
+      "cost_eur": 1997.0,
+      "entry_price": 665.69,
+      "quote_price": 663.34,
+      "quote_at": "2026-12-10T22:00:03+01:00",
+      "quote_type": "close",
+      "value_eur": 1987.95
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco Wholesale",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 2.018731,
+      "cost_eur": 1997.0,
+      "entry_price": 1070.46,
+      "quote_price": 1066.32,
+      "quote_at": "2026-12-10T22:00:01+01:00",
+      "quote_type": "close",
+      "value_eur": 1987.29
     },
     {
       "ticker": "TLX.DE",
@@ -189,101 +284,10 @@
       "quantity": 14.540817,
       "cost_eur": 1997.0,
       "entry_price": 137.2,
-      "quote_price": 138.8,
-      "quote_at": "2026-12-10T17:36:19+01:00",
-      "quote_type": "close",
-      "value_eur": 2018.27
-    },
-    {
-      "ticker": "V",
-      "name": "Visa",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 5.058115,
-      "cost_eur": 1997.0,
-      "entry_price": 426.9,
-      "quote_price": 430.51,
-      "quote_at": "2026-12-10T22:00:02+01:00",
-      "quote_type": "close",
-      "value_eur": 2011.86
-    },
-    {
-      "ticker": "LONN.SW",
-      "name": "Lonza Group",
-      "market": "HDAX",
-      "currency": "CHF",
-      "quantity": 2.708839,
-      "cost_eur": 1997.0,
-      "entry_price": 684.03,
-      "quote_price": 688.4,
-      "quote_at": "2026-12-11T09:00:39+01:00",
+      "quote_price": 136.0,
+      "quote_at": "2026-12-11T10:00:41+01:00",
       "quote_type": "last",
-      "value_eur": 2007.76
-    },
-    {
-      "ticker": "EW",
-      "name": "Edwards Lifesciences",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 20.624539,
-      "cost_eur": 1997.0,
-      "entry_price": 104.7,
-      "quote_price": 105.06,
-      "quote_at": "2026-12-10T22:00:02+01:00",
-      "quote_type": "close",
-      "value_eur": 2001.92
-    },
-    {
-      "ticker": "MSI",
-      "name": "Motorola Solutions",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 3.97551,
-      "cost_eur": 1997.0,
-      "entry_price": 543.16,
-      "quote_price": 544.66,
-      "quote_at": "2026-12-10T22:00:02+01:00",
-      "quote_type": "close",
-      "value_eur": 2000.52
-    },
-    {
-      "ticker": "IDXX",
-      "name": "IDEXX Laboratories",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 3.052362,
-      "cost_eur": 1997.0,
-      "entry_price": 707.43,
-      "quote_price": 707.59,
-      "quote_at": "2026-12-10T22:00:01+01:00",
-      "quote_type": "close",
-      "value_eur": 1995.46
-    },
-    {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 3.246184,
-      "cost_eur": 1997.0,
-      "entry_price": 665.19,
-      "quote_price": 663.34,
-      "quote_at": "2026-12-10T22:00:03+01:00",
-      "quote_type": "close",
-      "value_eur": 1989.46
-    },
-    {
-      "ticker": "COST",
-      "name": "Costco Wholesale",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 2.018731,
-      "cost_eur": 1997.0,
-      "entry_price": 1069.64,
-      "quote_price": 1066.32,
-      "quote_at": "2026-12-10T22:00:01+01:00",
-      "quote_type": "close",
-      "value_eur": 1988.8
+      "value_eur": 1977.55
     },
     {
       "ticker": "HNR1.DE",
@@ -294,7 +298,7 @@
       "cost_eur": 1997.0,
       "entry_price": 297.8,
       "quote_price": 294.6,
-      "quote_at": "2026-12-11T09:00:28+01:00",
+      "quote_at": "2026-12-11T10:00:28+01:00",
       "quote_type": "last",
       "value_eur": 1973.56
     },
@@ -305,11 +309,11 @@
       "currency": "USD",
       "quantity": 1.548683,
       "cost_eur": 1997.0,
-      "entry_price": 1394.3,
+      "entry_price": 1395.35,
       "quote_price": 1369.98,
       "quote_at": "2026-12-10T22:04:16+01:00",
       "quote_type": "close",
-      "value_eur": 1960.21
+      "value_eur": 1958.72
     },
     {
       "ticker": "LSEG.L",
@@ -318,11 +322,11 @@
       "currency": "GBp",
       "quantity": 15.824787,
       "cost_eur": 1997.0,
-      "entry_price": 10534.37,
-      "quote_price": 10345.0,
-      "quote_at": "2026-12-11T09:00:45+01:00",
+      "entry_price": 10531.6,
+      "quote_price": 10335.0,
+      "quote_at": "2026-12-11T10:00:41+01:00",
       "quote_type": "last",
-      "value_eur": 1959.09
+      "value_eur": 1957.68
     },
     {
       "ticker": "TMO",
@@ -331,11 +335,11 @@
       "currency": "USD",
       "quantity": 3.144036,
       "cost_eur": 1997.0,
-      "entry_price": 686.8,
+      "entry_price": 687.32,
       "quote_price": 673.88,
       "quote_at": "2026-12-10T22:00:02+01:00",
       "quote_type": "close",
-      "value_eur": 1957.47
+      "value_eur": 1955.99
     },
     {
       "ticker": "MTD",
@@ -344,11 +348,11 @@
       "currency": "USD",
       "quantity": 1.271132,
       "cost_eur": 1997.0,
-      "entry_price": 1698.74,
+      "entry_price": 1700.03,
       "quote_price": 1665.34,
       "quote_at": "2026-12-10T22:00:02+01:00",
       "quote_type": "close",
-      "value_eur": 1955.77
+      "value_eur": 1954.29
     },
     {
       "ticker": "AJG",
@@ -357,11 +361,11 @@
       "currency": "USD",
       "quantity": 7.499861,
       "cost_eur": 1997.0,
-      "entry_price": 287.92,
+      "entry_price": 288.13,
       "quote_price": 278.65,
       "quote_at": "2026-12-10T22:00:28+01:00",
       "quote_type": "close",
-      "value_eur": 1930.8
+      "value_eur": 1929.34
     }
   ]
 }
