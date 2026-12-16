@@ -3,7 +3,7 @@
   "start_date": "2026-12-01",
   "start_eur": 30000,
   "positions_as_of": "2026-12-16",
-  "updated_at": "2026-12-16T19:15:39+01:00",
+  "updated_at": "2026-12-16T20:15:41+01:00",
   "cash_eur": 45.04,
   "previous_close": {
     "at": "2026-12-15T22:00:00+01:00",
@@ -385,6 +385,10 @@
     {
       "at": "2026-12-16T19:15:39+01:00",
       "equity_eur": 29879.54
+    },
+    {
+      "at": "2026-12-16T20:15:41+01:00",
+      "equity_eur": 29884.22
     }
   ],
   "positions": [
@@ -396,49 +400,10 @@
       "quantity": 20.624539,
       "cost_eur": 1997.0,
       "entry_price": 103.2,
-      "quote_price": 106.36,
-      "quote_at": "2026-12-16T19:15:10+01:00",
+      "quote_price": 106.33,
+      "quote_at": "2026-12-16T20:15:41+01:00",
       "quote_type": "last",
-      "value_eur": 2056.18
-    },
-    {
-      "ticker": "MSI",
-      "name": "Motorola Solutions",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 3.985139,
-      "cost_eur": 1997.0,
-      "entry_price": 534.1,
-      "quote_price": 547.19,
-      "quote_at": "2026-12-16T19:15:35+01:00",
-      "quote_type": "last",
-      "value_eur": 2043.9
-    },
-    {
-      "ticker": "LONN.SW",
-      "name": "Lonza Group",
-      "market": "HDAX",
-      "currency": "CHF",
-      "quantity": 2.708839,
-      "cost_eur": 1997.0,
-      "entry_price": 686.57,
-      "quote_price": 702.8,
-      "quote_at": "2026-12-16T17:31:04+01:00",
-      "quote_type": "close",
-      "value_eur": 2042.17
-    },
-    {
-      "ticker": "NDAQ",
-      "name": "Nasdaq Inc.",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 19.789076,
-      "cost_eur": 1997.0,
-      "entry_price": 107.56,
-      "quote_price": 109.87,
-      "quote_at": "2026-12-16T19:15:25+01:00",
-      "quote_type": "last",
-      "value_eur": 2037.9
+      "value_eur": 2055.6
     },
     {
       "ticker": "TMO",
@@ -448,10 +413,49 @@
       "quantity": 3.146235,
       "cost_eur": 1997.0,
       "entry_price": 676.51,
-      "quote_price": 690.68,
-      "quote_at": "2026-12-16T19:15:31+01:00",
+      "quote_price": 695.28,
+      "quote_at": "2026-12-16T20:15:39+01:00",
       "quote_type": "last",
-      "value_eur": 2036.79
+      "value_eur": 2050.36
+    },
+    {
+      "ticker": "LONN.SW",
+      "name": "Lonza Group",
+      "market": "HDAX",
+      "currency": "CHF",
+      "quantity": 2.708839,
+      "cost_eur": 1997.0,
+      "entry_price": 686.06,
+      "quote_price": 702.8,
+      "quote_at": "2026-12-16T17:31:04+01:00",
+      "quote_type": "close",
+      "value_eur": 2043.68
+    },
+    {
+      "ticker": "MSI",
+      "name": "Motorola Solutions",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 3.985139,
+      "cost_eur": 1997.0,
+      "entry_price": 534.1,
+      "quote_price": 546.81,
+      "quote_at": "2026-12-16T20:15:24+01:00",
+      "quote_type": "last",
+      "value_eur": 2042.48
+    },
+    {
+      "ticker": "NDAQ",
+      "name": "Nasdaq Inc.",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 19.789076,
+      "cost_eur": 1997.0,
+      "entry_price": 107.56,
+      "quote_price": 109.66,
+      "quote_at": "2026-12-16T20:15:33+01:00",
+      "quote_type": "last",
+      "value_eur": 2033.91
     },
     {
       "ticker": "IDXX",
@@ -461,10 +465,10 @@
       "quantity": 3.052362,
       "cost_eur": 1997.0,
       "entry_price": 697.31,
-      "quote_price": 699.35,
-      "quote_at": "2026-12-16T19:12:06+01:00",
+      "quote_price": 697.4,
+      "quote_at": "2026-12-16T20:12:56+01:00",
       "quote_type": "last",
-      "value_eur": 2000.81
+      "value_eur": 1995.25
     },
     {
       "ticker": "V",
@@ -474,10 +478,10 @@
       "quantity": 5.058115,
       "cost_eur": 1997.0,
       "entry_price": 420.8,
-      "quote_price": 420.42,
-      "quote_at": "2026-12-16T19:15:39+01:00",
+      "quote_price": 420.1,
+      "quote_at": "2026-12-16T20:15:41+01:00",
       "quote_type": "last",
-      "value_eur": 1993.18
+      "value_eur": 1991.7
     },
     {
       "ticker": "LSEG.L",
@@ -486,11 +490,11 @@
       "currency": "GBp",
       "quantity": 15.824787,
       "cost_eur": 1997.0,
-      "entry_price": 10555.3,
+      "entry_price": 10546.6,
       "quote_price": 10520.0,
       "quote_at": "2026-12-16T17:57:34+01:00",
       "quote_type": "close",
-      "value_eur": 1988.4
+      "value_eur": 1989.9
     },
     {
       "ticker": "MTD",
@@ -500,23 +504,10 @@
       "quantity": 1.271132,
       "cost_eur": 1997.0,
       "entry_price": 1674.45,
-      "quote_price": 1651.68,
-      "quote_at": "2026-12-16T19:13:41+01:00",
+      "quote_price": 1659.67,
+      "quote_at": "2026-12-16T20:15:10+01:00",
       "quote_type": "last",
-      "value_eur": 1967.87
-    },
-    {
-      "ticker": "MA",
-      "name": "Mastercard",
-      "market": "NDX",
-      "currency": "USD",
-      "quantity": 3.246184,
-      "cost_eur": 1997.0,
-      "entry_price": 655.68,
-      "quote_price": 644.93,
-      "quote_at": "2026-12-16T19:15:40+01:00",
-      "quote_type": "last",
-      "value_eur": 1962.31
+      "value_eur": 1977.38
     },
     {
       "ticker": "TLX.DE",
@@ -532,17 +523,17 @@
       "value_eur": 1960.1
     },
     {
-      "ticker": "LLY",
-      "name": "Eli Lilly",
+      "ticker": "MA",
+      "name": "Mastercard",
       "market": "NDX",
       "currency": "USD",
-      "quantity": 1.548683,
+      "quantity": 3.246184,
       "cost_eur": 1997.0,
-      "entry_price": 1374.36,
-      "quote_price": 1338.99,
-      "quote_at": "2026-12-16T19:15:40+01:00",
+      "entry_price": 655.68,
+      "quote_price": 644.04,
+      "quote_at": "2026-12-16T20:15:41+01:00",
       "quote_type": "last",
-      "value_eur": 1943.65
+      "value_eur": 1959.6
     },
     {
       "ticker": "AJG",
@@ -552,10 +543,23 @@
       "quantity": 7.499861,
       "cost_eur": 1997.0,
       "entry_price": 283.8,
-      "quote_price": 276.42,
-      "quote_at": "2026-12-16T19:15:40+01:00",
+      "quote_price": 276.16,
+      "quote_at": "2026-12-16T20:15:23+01:00",
       "quote_type": "last",
-      "value_eur": 1943.13
+      "value_eur": 1941.3
+    },
+    {
+      "ticker": "LLY",
+      "name": "Eli Lilly",
+      "market": "NDX",
+      "currency": "USD",
+      "quantity": 1.548683,
+      "cost_eur": 1997.0,
+      "entry_price": 1374.36,
+      "quote_price": 1334.7,
+      "quote_at": "2026-12-16T20:15:41+01:00",
+      "quote_type": "last",
+      "value_eur": 1937.43
     },
     {
       "ticker": "HNR1.DE",
@@ -578,10 +582,10 @@
       "quantity": 2.018731,
       "cost_eur": 1997.0,
       "entry_price": 1054.35,
-      "quote_price": 1015.8,
-      "quote_at": "2026-12-16T19:15:35+01:00",
+      "quote_price": 1017.06,
+      "quote_at": "2026-12-16T20:15:41+01:00",
       "quote_type": "last",
-      "value_eur": 1922.06
+      "value_eur": 1924.44
     }
   ]
 }
