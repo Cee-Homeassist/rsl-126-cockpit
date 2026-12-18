@@ -9,7 +9,7 @@
   "start_date": "2026-12-01",
   "start_eur": 30000,
   "positions_as_of": "2026-12-18",
-  "updated_at": "2026-12-18T19:15:50+01:00",
+  "updated_at": "2026-12-18T20:15:49+01:00",
   "cash_eur": 45.04,
   "previous_close": {
     "at": "2026-12-17T22:00:00+01:00",
@@ -515,6 +515,10 @@
     {
       "at": "2026-12-18T19:15:50+01:00",
       "equity_eur": 30252.46
+    },
+    {
+      "at": "2026-12-18T20:15:49+01:00",
+      "equity_eur": 30231.38
     }
   ],
   "positions": [
@@ -525,11 +529,11 @@
       "currency": "USD",
       "quantity": 3.146235,
       "cost_eur": 1997.0,
-      "entry_price": 677.74,
-      "quote_price": 711.72,
-      "quote_at": "2026-12-18T19:15:50+01:00",
+      "entry_price": 677.67,
+      "quote_price": 710.01,
+      "quote_at": "2026-12-18T20:15:30+01:00",
       "quote_type": "last",
-      "value_eur": 2095.02
+      "value_eur": 2090.24
     },
     {
       "ticker": "NDAQ",
@@ -538,11 +542,11 @@
       "currency": "USD",
       "quantity": 19.789076,
       "cost_eur": 1997.0,
-      "entry_price": 107.75,
-      "quote_price": 113.02,
-      "quote_at": "2026-12-18T19:15:23+01:00",
+      "entry_price": 107.74,
+      "quote_price": 112.77,
+      "quote_at": "2026-12-18T20:15:46+01:00",
       "quote_type": "last",
-      "value_eur": 2092.53
+      "value_eur": 2088.12
     },
     {
       "ticker": "MSI",
@@ -551,11 +555,11 @@
       "currency": "USD",
       "quantity": 3.985139,
       "cost_eur": 1997.0,
-      "entry_price": 535.07,
-      "quote_price": 559.45,
-      "quote_at": "2026-12-18T19:15:46+01:00",
+      "entry_price": 535.01,
+      "quote_price": 557.41,
+      "quote_at": "2026-12-18T20:15:30+01:00",
       "quote_type": "last",
-      "value_eur": 2085.91
+      "value_eur": 2078.54
     },
     {
       "ticker": "LONN.SW",
@@ -564,11 +568,11 @@
       "currency": "CHF",
       "quantity": 2.708839,
       "cost_eur": 1997.0,
-      "entry_price": 683.29,
+      "entry_price": 682.95,
       "quote_price": 705.0,
       "quote_at": "2026-12-18T17:30:22+01:00",
       "quote_type": "close",
-      "value_eur": 2058.39
+      "value_eur": 2059.41
     },
     {
       "ticker": "EW",
@@ -577,11 +581,11 @@
       "currency": "USD",
       "quantity": 20.624539,
       "cost_eur": 1997.0,
-      "entry_price": 103.39,
-      "quote_price": 106.11,
-      "quote_at": "2026-12-18T19:15:52+01:00",
+      "entry_price": 103.38,
+      "quote_price": 105.94,
+      "quote_at": "2026-12-18T20:15:38+01:00",
       "quote_type": "last",
-      "value_eur": 2047.44
+      "value_eur": 2044.37
     },
     {
       "ticker": "IDXX",
@@ -590,11 +594,11 @@
       "currency": "USD",
       "quantity": 3.052362,
       "cost_eur": 1997.0,
-      "entry_price": 698.58,
-      "quote_price": 714.85,
-      "quote_at": "2026-12-18T19:15:09+01:00",
+      "entry_price": 698.51,
+      "quote_price": 713.71,
+      "quote_at": "2026-12-18T20:14:58+01:00",
       "quote_type": "last",
-      "value_eur": 2041.46
+      "value_eur": 2038.42
     },
     {
       "ticker": "V",
@@ -603,11 +607,11 @@
       "currency": "USD",
       "quantity": 5.058115,
       "cost_eur": 1997.0,
-      "entry_price": 421.56,
-      "quote_price": 428.95,
-      "quote_at": "2026-12-18T19:15:47+01:00",
+      "entry_price": 421.52,
+      "quote_price": 429.12,
+      "quote_at": "2026-12-18T20:15:48+01:00",
       "quote_type": "last",
-      "value_eur": 2029.97
+      "value_eur": 2030.97
     },
     {
       "ticker": "LSEG.L",
@@ -616,11 +620,11 @@
       "currency": "GBp",
       "quantity": 15.824787,
       "cost_eur": 1997.0,
-      "entry_price": 10538.41,
+      "entry_price": 10534.25,
       "quote_price": 10615.0,
-      "quote_at": "2026-12-18T17:52:37+01:00",
+      "quote_at": "2026-12-18T20:00:36+01:00",
       "quote_type": "close",
-      "value_eur": 2009.55
+      "value_eur": 2010.22
     },
     {
       "ticker": "MA",
@@ -629,11 +633,11 @@
       "currency": "USD",
       "quantity": 3.246184,
       "cost_eur": 1997.0,
-      "entry_price": 656.87,
-      "quote_price": 657.11,
-      "quote_at": "2026-12-18T19:15:53+01:00",
+      "entry_price": 656.8,
+      "quote_price": 656.74,
+      "quote_at": "2026-12-18T20:15:45+01:00",
       "quote_type": "last",
-      "value_eur": 1995.71
+      "value_eur": 1994.82
     },
     {
       "ticker": "TLX.DE",
@@ -655,11 +659,11 @@
       "currency": "USD",
       "quantity": 1.271132,
       "cost_eur": 1997.0,
-      "entry_price": 1677.5,
-      "quote_price": 1665.11,
-      "quote_at": "2026-12-18T19:15:45+01:00",
+      "entry_price": 1677.32,
+      "quote_price": 1662.56,
+      "quote_at": "2026-12-18T20:15:36+01:00",
       "quote_type": "last",
-      "value_eur": 1980.26
+      "value_eur": 1977.45
     },
     {
       "ticker": "AJG",
@@ -668,11 +672,11 @@
       "currency": "USD",
       "quantity": 7.499861,
       "cost_eur": 1997.0,
-      "entry_price": 284.31,
-      "quote_price": 280.85,
-      "quote_at": "2026-12-18T19:15:40+01:00",
+      "entry_price": 284.28,
+      "quote_price": 280.84,
+      "quote_at": "2026-12-18T20:15:23+01:00",
       "quote_type": "last",
-      "value_eur": 1970.69
+      "value_eur": 1970.83
     },
     {
       "ticker": "COST",
@@ -681,11 +685,11 @@
       "currency": "USD",
       "quantity": 2.018731,
       "cost_eur": 1997.0,
-      "entry_price": 1056.27,
-      "quote_price": 1038.18,
-      "quote_at": "2026-12-18T19:15:33+01:00",
+      "entry_price": 1056.16,
+      "quote_price": 1038.41,
+      "quote_at": "2026-12-18T20:15:48+01:00",
       "quote_type": "last",
-      "value_eur": 1960.85
+      "value_eur": 1961.48
     },
     {
       "ticker": "HNR1.DE",
@@ -707,11 +711,11 @@
       "currency": "USD",
       "quantity": 1.548683,
       "cost_eur": 1997.0,
-      "entry_price": 1376.86,
-      "quote_price": 1314.08,
-      "quote_at": "2026-12-18T19:15:50+01:00",
+      "entry_price": 1376.71,
+      "quote_price": 1315.2,
+      "quote_at": "2026-12-18T20:15:48+01:00",
       "quote_type": "last",
-      "value_eur": 1904.03
+      "value_eur": 1905.86
     }
   ]
 }
