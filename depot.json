@@ -97,7 +97,7 @@
   "start_date": "2026-12-01",
   "start_eur": 30000,
   "positions_as_of": "2026-12-24",
-  "updated_at": "2026-12-24T21:15:51+01:00",
+  "updated_at": "2026-12-24T22:15:44+01:00",
   "cash_eur": 45.04,
   "previous_close": {
     "at": "2026-12-23T22:00:00+01:00",
@@ -871,6 +871,14 @@
     {
       "at": "2026-12-24T21:15:51+01:00",
       "equity_eur": 30924.86
+    },
+    {
+      "at": "2026-12-24T22:00:00+01:00",
+      "equity_eur": 30925.73
+    },
+    {
+      "at": "2026-12-24T22:15:44+01:00",
+      "equity_eur": 30925.72
     }
   ],
   "positions": [
@@ -933,11 +941,11 @@
       "currency": "CHF",
       "quantity": 2.708839,
       "cost_eur": 1997.0,
-      "entry_price": 680.11,
+      "entry_price": 679.94,
       "quote_price": 715.0,
       "quote_at": "2026-12-23T17:31:44+01:00",
       "quote_type": "close",
-      "value_eur": 2097.35
+      "value_eur": 2097.87
     },
     {
       "ticker": "IDXX",
@@ -972,11 +980,11 @@
       "currency": "GBp",
       "quantity": 15.824787,
       "cost_eur": 1997.0,
-      "entry_price": 10550.26,
+      "entry_price": 10548.74,
       "quote_price": 10955.0,
       "quote_at": "2026-12-24T13:48:08+01:00",
       "quote_type": "close",
-      "value_eur": 2071.49
+      "value_eur": 2071.83
     },
     {
       "ticker": "TLX.DE",
