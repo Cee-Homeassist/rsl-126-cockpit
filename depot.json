@@ -79,6 +79,10 @@
       {
         "date": "2026-12-25",
         "value_eur": 30994.42
+      },
+      {
+        "date": "2026-12-28",
+        "value_eur": 31008.24
       }
     ]
   },
@@ -105,7 +109,7 @@
   "start_date": "2026-12-01",
   "start_eur": 30000,
   "positions_as_of": "2026-12-28",
-  "updated_at": "2026-12-28T22:15:52+01:00",
+  "updated_at": "2026-12-28T23:15:50+01:00",
   "cash_eur": 45.04,
   "previous_close": {
     "at": "2026-12-25T22:00:00+01:00",
@@ -1014,11 +1018,15 @@
     },
     {
       "at": "2026-12-28T22:00:00+01:00",
-      "equity_eur": 31017.33
+      "equity_eur": 31008.24
     },
     {
       "at": "2026-12-28T22:15:52+01:00",
       "equity_eur": 31017.35
+    },
+    {
+      "at": "2026-12-28T23:15:50+01:00",
+      "equity_eur": 31008.23
     }
   ],
   "positions": [
@@ -1029,11 +1037,11 @@
       "currency": "USD",
       "quantity": 3.146235,
       "cost_eur": 1997.0,
-      "entry_price": 676.65,
+      "entry_price": 676.94,
       "quote_price": 727.25,
       "quote_at": "2026-12-28T22:00:02+01:00",
       "quote_type": "close",
-      "value_eur": 2144.18
+      "value_eur": 2143.26
     },
     {
       "ticker": "MSI",
@@ -1042,11 +1050,11 @@
       "currency": "USD",
       "quantity": 3.985139,
       "cost_eur": 1997.0,
-      "entry_price": 534.21,
+      "entry_price": 534.44,
       "quote_price": 569.8,
       "quote_at": "2026-12-28T22:00:02+01:00",
       "quote_type": "close",
-      "value_eur": 2127.9
+      "value_eur": 2126.99
     },
     {
       "ticker": "NDAQ",
@@ -1055,11 +1063,11 @@
       "currency": "USD",
       "quantity": 19.789076,
       "cost_eur": 1997.0,
-      "entry_price": 107.58,
+      "entry_price": 107.63,
       "quote_price": 114.51,
       "quote_at": "2026-12-28T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 2123.51
+      "value_eur": 2122.61
     },
     {
       "ticker": "V",
@@ -1068,11 +1076,11 @@
       "currency": "USD",
       "quantity": 5.058115,
       "cost_eur": 1997.0,
-      "entry_price": 420.89,
+      "entry_price": 421.07,
       "quote_price": 447.08,
       "quote_at": "2026-12-28T22:00:02+01:00",
       "quote_type": "close",
-      "value_eur": 2119.14
+      "value_eur": 2118.24
     },
     {
       "ticker": "LONN.SW",
@@ -1081,11 +1089,11 @@
       "currency": "CHF",
       "quantity": 2.708839,
       "cost_eur": 1997.0,
-      "entry_price": 679.64,
+      "entry_price": 679.45,
       "quote_price": 719.8,
       "quote_at": "2026-12-28T17:31:39+01:00",
       "quote_type": "close",
-      "value_eur": 2112.9
+      "value_eur": 2113.47
     },
     {
       "ticker": "IDXX",
@@ -1094,11 +1102,11 @@
       "currency": "USD",
       "quantity": 3.052362,
       "cost_eur": 1997.0,
-      "entry_price": 697.46,
+      "entry_price": 697.76,
       "quote_price": 730.1,
       "quote_at": "2026-12-28T22:00:01+01:00",
       "quote_type": "close",
-      "value_eur": 2088.36
+      "value_eur": 2087.46
     },
     {
       "ticker": "LSEG.L",
@@ -1107,7 +1115,7 @@
       "currency": "GBp",
       "quantity": 15.824787,
       "cost_eur": 1997.0,
-      "entry_price": 10527.69,
+      "entry_price": 10527.56,
       "quote_price": 10955.0,
       "quote_at": "2026-12-24T13:48:08+01:00",
       "quote_type": "close",
@@ -1120,11 +1128,11 @@
       "currency": "USD",
       "quantity": 3.246184,
       "cost_eur": 1997.0,
-      "entry_price": 655.82,
+      "entry_price": 656.1,
       "quote_price": 682.01,
       "quote_at": "2026-12-28T22:00:02+01:00",
       "quote_type": "close",
-      "value_eur": 2074.67
+      "value_eur": 2073.79
     },
     {
       "ticker": "TLX.DE",
@@ -1146,11 +1154,11 @@
       "currency": "USD",
       "quantity": 20.624539,
       "cost_eur": 1997.0,
-      "entry_price": 103.22,
+      "entry_price": 103.27,
       "quote_price": 105.39,
       "quote_at": "2026-12-28T22:00:02+01:00",
       "quote_type": "close",
-      "value_eur": 2036.9
+      "value_eur": 2036.03
     },
     {
       "ticker": "AJG",
@@ -1159,11 +1167,11 @@
       "currency": "USD",
       "quantity": 7.499861,
       "cost_eur": 1997.0,
-      "entry_price": 283.86,
+      "entry_price": 283.98,
       "quote_price": 287.76,
       "quote_at": "2026-12-28T22:00:02+01:00",
       "quote_type": "close",
-      "value_eur": 2022.41
+      "value_eur": 2021.55
     },
     {
       "ticker": "HNR1.DE",
@@ -1185,11 +1193,11 @@
       "currency": "USD",
       "quantity": 1.271132,
       "cost_eur": 1997.0,
-      "entry_price": 1674.81,
+      "entry_price": 1675.53,
       "quote_price": 1686.86,
       "quote_at": "2026-12-28T22:00:02+01:00",
       "quote_type": "close",
-      "value_eur": 2009.35
+      "value_eur": 2008.49
     },
     {
       "ticker": "COST",
@@ -1198,11 +1206,11 @@
       "currency": "USD",
       "quantity": 2.018731,
       "cost_eur": 1997.0,
-      "entry_price": 1054.58,
+      "entry_price": 1055.03,
       "quote_price": 1053.08,
       "quote_at": "2026-12-28T22:00:00+01:00",
       "quote_type": "close",
-      "value_eur": 1992.17
+      "value_eur": 1991.32
     },
     {
       "ticker": "LLY",
@@ -1211,11 +1219,11 @@
       "currency": "USD",
       "quantity": 1.548683,
       "cost_eur": 1997.0,
-      "entry_price": 1374.66,
+      "entry_price": 1375.24,
       "quote_price": 1346.24,
-      "quote_at": "2026-12-28T22:00:01+01:00",
+      "quote_at": "2026-12-28T22:03:51+01:00",
       "quote_type": "close",
-      "value_eur": 1953.76
+      "value_eur": 1952.92
     }
   ]
 }
