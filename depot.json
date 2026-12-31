@@ -117,7 +117,7 @@
   "start_date": "2026-12-01",
   "start_eur": 30000,
   "positions_as_of": "2026-12-30",
-  "updated_at": "2026-12-31T10:15:51+01:00",
+  "updated_at": "2026-12-31T11:15:48+01:00",
   "cash_eur": 45.04,
   "previous_close": {
     "at": "2026-12-30T22:00:00+01:00",
@@ -1171,6 +1171,10 @@
     {
       "at": "2026-12-31T10:15:51+01:00",
       "equity_eur": 31048.2
+    },
+    {
+      "at": "2026-12-31T11:15:48+01:00",
+      "equity_eur": 31049.71
     }
   ],
   "positions": [
@@ -1247,10 +1251,10 @@
       "quantity": 15.824787,
       "cost_eur": 1997.0,
       "entry_price": 10522.9,
-      "quote_price": 11072.06,
-      "quote_at": "2026-12-31T10:00:32+01:00",
+      "quote_price": 11080.0,
+      "quote_at": "2026-12-31T11:00:29+01:00",
       "quote_type": "last",
-      "value_eur": 2099.05
+      "value_eur": 2100.56
     },
     {
       "ticker": "IDXX",
